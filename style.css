@@ -1,0 +1,215 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #F5F5F5;
+}
+
+button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400;
+  margin: 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 122px;
+    margin-left: 164px;
+    margin-right: 203px;
+}
+
+.welcome .container {
+    box-sizing: border-box;
+    max-width: 1170px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+    align-items: center;
+}
+
+.welcome {
+    background-image: url("./Slider.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center;
+    box-sizing: border-box;
+}
+
+.welcome__text {
+    width: 616px;
+    padding-bottom: 211px;
+}
+
+.welcome__subtitle {
+    margin-bottom: 22px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #FFFFFF;
+}
+
+.welcome__title {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 74px;
+    color: #FFFFFF;
+}
+
+.welcome__desc {
+    margin-top: 24px;    
+    margin-bottom: 45px;    
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #FFFFFF;
+}
+
+.Deation-Evaluation {
+    margin-top: 149px;
+}
+
+.services{
+    width: 1110px;
+    height: 461px;
+    margin: 0 auto;
+}
+
+.services .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.card1 {
+    width: 255px;
+    height: 309px;
+}
+
+.services-title {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 34px;
+    text-transform: uppercase;
+    color: #4D533C;
+    margin-bottom: 20px;
+}
+
+.services-desk {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+    color: rgba(33, 56, 66, 0.6);
+    margin-bottom: 30px;
+}
+
+.card2 {
+    width: 255px;
+    height: 309px;
+}
+
+.card3 {
+    width: 255px;
+    height: 309px;
+}
+
+.card4 {
+    width: 255px;
+    height: 309px;
+}
+
+h2 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 46px;
+    color: #4D533C;
+    margin-bottom: 60px;
+}
+
+.services .container a {
+    color: #FFD723;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-decoration: none;
+}
+
+
+.btn-reg {
+    padding: 10px 20px;
+    background: #FFD723;
+    color: #4D533C;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+}
+
+
+.reg-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+.reg-modal__content {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: 100px auto;
+    border-radius: 5px;
+}
+
+.reg-modal__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.reg-modal__close {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.reg-modal__body input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.reg-modal__body input[type="submit"] {
+    background: #FFD723;
+    color: #4D533C;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+
+.show-modal {
+    display: block;
+}
